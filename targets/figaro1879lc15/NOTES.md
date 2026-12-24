@@ -1,10 +1,10 @@
 # Le Figaro, L. C. 15
 
-Status: no write-up (read in part from existing decipherment; 34/80 words exact in replay, 310/315 units)
+Status: no write-up (read in part from existing decipherment; 42/108 words exact in replay, 28/108 counting M.B. initials as holes, 389/396 units)
 
 The two September 1879 messages repeat BIEN T’ADORE. The spacing is editorial. This is the earlier system, separate from the second key in issue #2039. The edited reading follows Daniel Navarro Leiva for 5370. The literal table follows Reinhard.
 
-9 notices, 34 of 80 cipher words exact in the replay (310/315 units). Each bracketed word counts as a hole, except the `M.B.` signature initials, which the replay counts as read (9 words; 25/80 if they are counted as holes). The short-text rule is applied to each notice separately. It allows up to two holes.
+12 notices, 42 of 108 cipher words exact in the replay (389/396 units, 7 open-code units: 6× `i`, 1× `l`). Each bracketed word counts as a hole, except the `M.B.`/`M.B.B.`/`M.B.M.B.` signature initials, which the replay counts as read (14 words; 28/108 if they are counted as holes). The short-text rule is applied to each notice separately. It allows up to two holes.
 
 Read continuous letters and digits under Reinhard’s first LC15 table. Both 0 and o can represent S. Both 5 and y give M here.
 
@@ -26,6 +26,7 @@ Catalogue | Print | Prior work | Sure words | Reading
 - too-short: 5861 lettes → lett[r]es, mais → [Vais].
 - open-codes: 1880 notices (5569, 5570, 5571, 5572, 5573, 5578). Abbreviated telegraphic French words (7-10 marked expansions per notice) exceed the short-text 2-hole rule.
 - open-codes: 5865 w13 (dgm0 = unes) and 3 slips. Unidentified referent unes plus [revenu], [baise], [tristement].
+- open-codes: 1880 notices (5568, 5574, 5577). Open signs `i` (6×) and `l` (1×) plus abbreviated telegraphic French expansions.
 
 ## Escalation
 
@@ -56,6 +57,9 @@ cb164054933c7e3d1bac1edca702669184084158e85345e35df645d7e51df65f  18800919-LC15.
 50c42b5c7df8e41b44efd89e0a1c41075d766936f812b7b119bdbe7d49664a3b  18800926-LC15.jpg
 874f77f7dd3d386890c8fdad14870a80f6ec5073686bc210324e988babeb66fb  18801003-LC15.jpg
 1f1cd758fbb9632367ac123ccdaf1fa4d25b61aef9202933f70b6b29c8fcea6f  18801026-LC15.jpg
+0dfd368e4839694ac48f210def96b783feed0131ebb19068dfb1efbb4dd20bad  18800828-LC15.jpg
+f9af4c8a89e4329b1cefe68f63a8af96ec5bca92efdb45c5a5a5a1299ef85d5e  18801010-LC15.jpg
+44633bf77ee6c0a432c6a11d95d5533eee5222b65859e5e5e603be01058d0ab6  18801019-LC15.jpg
 ~~~
 
 ## Related notices
@@ -81,4 +85,11 @@ cb164054933c7e3d1bac1edca702669184084158e85345e35df645d7e51df65f  18800919-LC15.
   - `96709my` (5865 w14) - read: `[tristement]`; checked: image, decode (abbreviated `tristem`)
 - Remaining gaps:
   - `5865 w13 (dgm0 = unes)` — unclear referent after *baise* (blocker: open-codes)
-- **L. C. 15 notices still outside this folder**: #5568, #5574, #5577, and 15 Oct / 21 Oct 1879.
+- **L. C. 15 notices still outside this folder**: 15 Oct / 21 Oct 1879.
+
+## Added remaining 1880 L. C. 15 notices (`notices/5568`, `5574`, `5577`)
+- Sources: Didier Müller Gallica crops `18800828-LC15.jpg` (`#5568`), `18801010-LC15.jpg` (`#5574`), and `18801019-LC15.jpg` (`#5577`).
+- **Print check and explicit departure from Reinhard’s LC15 table (`i` and `l`):** Direct inspection of all three Gallica/Müller prints confirms that all **6 occurrences** of `i` (`5io`, `9iu`, `gi5` in `5568`; `5io`, `9iu` in `5574`; `4i` in `5577`) are unmistakably printed as dotted lowercase `i` (distinct from crossbarred `t` as in `2tgb` of `5577`), and `l` in `5577` (`pl9`) is printed as lowercase `l`. Reinhard’s published `LC15` table assigns `i = g` and `l = h`, which would produce `mgs`, `tgj`, `ngm`, `fg`, and `dht` here. Rather than forcing `i = g`/`l = h` or promoting a conjectural `i = o` (likely a newspaper typesetter’s `i`/`t` slip for `t = o` in `m[o]is`, `t[ou]j[ours]`, `f[o][llement]`), both `i` and `l` are intentionally left blank (open) in `key.tsv` and bracketed in `reading.txt`.
+- **`5568` (`1880-08-28`):** `Triste [mois] [adore] [toujours] [M.B.] des [noms?] [moi] [tendre] [baisers].` (`2/10` unbracketed exact, `3/10` in replay with `M.B.`; `gi5 = n?m` remains uncertain).
+- **`5574` (`1880-10-10`):** `[Remis] par [M.B.B.] [malheureuse] [mois] [M.B.B.] [tendre] [t’adore] [toujours].` (`1/9` unbracketed exact, `3/9` in replay with two `M.B.B.`).
+- **`5577` (`1880-10-19`):** `[Encore] [?] long[ue] [semaine] [t’adore] [follement?] [reçu] [lettre]. [M.B.M.B.]` (`0/9` unbracketed exact, `1/9` in replay with `M.B.M.B.`; `pl9 = d?t` is left explicitly open as `[?]` and `long` is expanded to feminine `long[ue]` to agree with `semaine`).
